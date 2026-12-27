@@ -4,8 +4,8 @@
 
 Es la base de todo lo demás. Los proyectos 3 a 7 leen y escriben aquí.
 
-Parte de tu práctica en Sybase (`wk_moneda`, `wk_tipo`, `wk_causa`, `wk_cuenta`, `wk_transaccion`).
-Cambia el nombre (ya sin el prefijo `wk_`) y la sintaxis de T-SQL para SQL Server.
+Parte de mi práctica en Sybase (`wk_moneda`, `wk_tipo`, `wk_causa`, `wk_cuenta`, `wk_transaccion`).
+Aquí cambian los nombres (ya sin el prefijo `wk_`) y la sintaxis de T-SQL para SQL Server.
 
 ## Cómo ejecutarlo
 
@@ -23,7 +23,7 @@ Abre cada script en **SQL Server Management Studio** y ejecútalos en este orden
 
 Necesitas SQL Server 2016 SP1 o superior. Sirve la edición Express o Developer, ambas gratis.
 
-## Mapa de la guía a los scripts
+## Qué contiene cada script
 
 1. Tablas con llaves primarias y foráneas → script 1.
 2. Stored procedures → script 2.
@@ -52,7 +52,3 @@ transacciones, manejo de errores, backups y seguridad.
 - Los mensajes de error no llevan tildes a propósito, para evitar problemas de codificación.
 - `UPDLOCK` en `sp_registrar_movimiento` evita que dos retiros simultáneos dejen la cuenta en negativo.
 - La cadena de conexión que usan los otros proyectos está en cada `App.config` o `Web.config`.
-
-## Captura de pantalla
-
-Agrega aquí una captura del plan de ejecución antes y después del índice: `docs/plan-antes.png` y `docs/plan-despues.png`

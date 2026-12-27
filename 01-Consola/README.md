@@ -27,7 +27,7 @@ Los datos viven en memoria (clase `Banco`). En el proyecto 2 pasan a SQL Server.
 
 No se puede retirar más del saldo. `Cuenta.Retirar` lanza `SaldoInsuficienteException`.
 
-## Ver el MSIL (paso 5 de la guía)
+## Ver el MSIL
 
 1. Compila el proyecto.
 2. Abre **Developer Command Prompt** de Visual Studio.
@@ -52,7 +52,3 @@ No se puede retirar más del saldo. `Cuenta.Retirar` lanza `SaldoInsuficienteExc
    - El `.csproj` y el modelo de ejecución.
    - Nullable reference types.
    - Funciona en Linux y macOS.
-
-## Captura de pantalla
-
-Agrega aquí una captura de la consola funcionando: `docs/consola.png`

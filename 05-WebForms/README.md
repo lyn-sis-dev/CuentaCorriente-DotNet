@@ -42,7 +42,7 @@ Si Visual Studio se queja de los `.designer.cs`, bórralos: se regeneran solos a
 
 Todas las consultas usan **parámetros** (los hace `CuentaCorriente.Datos`). Nunca se concatena texto del usuario dentro del SQL.
 
-## Ejercicios de la guía
+## Ejercicios
 
 ### Ciclo de vida
 
@@ -56,10 +56,7 @@ Todas las consultas usan **parámetros** (los hace `CuentaCorriente.Datos`). Nun
 1. En `Movimientos.aspx` marca y desmarca "Guardar la grilla en ViewState".
 2. Mira la línea "Tamaño de la petición recibida" después de cambiar de cuenta.
 3. Con `ViewState` activo, el POST es más grande porque lleva todo el contenido de la grilla.
-4. Anota los dos tamaños:
-   - Con ViewState: _____ bytes
-   - Sin ViewState: _____ bytes
-5. También puedes ver el `__VIEWSTATE` en *Ver código fuente* del navegador.
+4. También puedes ver el `__VIEWSTATE` en *Ver código fuente* del navegador.
 
 ### Session y Cache
 
@@ -71,6 +68,12 @@ Todas las consultas usan **parámetros** (los hace `CuentaCorriente.Datos`). Nun
 
 Ciclo de vida, ViewState, PostBack, code-behind, controles de servidor, Master Pages, formas de guardar estado y `web.config`.
 
-## Captura de pantalla
+## Capturas de pantalla
 
-Agrega aquí capturas de `Cuentas.aspx` y de `Movimientos.aspx` con el Trace: `docs/webforms-cuentas.png` y `docs/webforms-trace.png`
+Página de cuentas (`Cuentas.aspx`):
+
+![Cuentas](../docs/webforms-cuentas.png)
+
+Ciclo de vida en el Trace de `Movimientos.aspx`:
+
+![Trace](../docs/webforms-trace.png)
