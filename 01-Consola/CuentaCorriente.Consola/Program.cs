@@ -14,7 +14,7 @@ namespace CuentaCorriente.Consola
             Console.OutputEncoding = Encoding.UTF8;
 
             // Datos de ejemplo para no empezar vacío
-            banco.CrearCuenta("Job Sis", Moneda.Quetzal, 1000m);
+            banco.CrearCuenta("Ana Torres", Moneda.Quetzal, 1000m);
 
             bool salir = false;
             while (!salir)

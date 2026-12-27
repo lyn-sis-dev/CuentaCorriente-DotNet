@@ -8,7 +8,7 @@ GO
 
 DECLARE @c1 INT, @c2 INT;
 
-EXEC dbo.sp_crear_cuenta @numero = 'CC-0001', @titular = N'Job Sis',
+EXEC dbo.sp_crear_cuenta @numero = 'CC-0001', @titular = N'Ana Torres',
      @codigo_moneda = 'GTQ', @saldo_inicial = 1000, @id_cuenta = @c1 OUTPUT;
 
 EXEC dbo.sp_crear_cuenta @numero = 'CC-0002', @titular = N'Cuenta de ejemplo',
